@@ -69,4 +69,14 @@ Whether you're just getting started or brushing up on concepts, I hope this wiki
 
 ---
 
-Would you like me to generate a version with clickable Colab badges and internal links once your repo structure is set up?
+## 📚 References
+
+This wiki draws inspiration and learning materials from the following excellent resources:
+
+1. **[Machine Learning with PyTorch and Scikit-Learn](https://www.oreilly.com/library/view/machine-learning-with/9781801819312/)**  
+   by Sebastian Raschka, Yuxi Liu, and Vahid Mirjalili — A practical guide covering foundational ML concepts and PyTorch-based deep learning workflows.
+
+2. **[Deep Learning Interviews](https://arxiv.org/abs/2201.00650)**  
+   by Shlomo Kashani — A helpful compilation of common deep learning questions and answers, great for understanding core ideas and preparing for interviews.
+
+3. **《機器學習實戰》（Machine Learning in Action）**  
