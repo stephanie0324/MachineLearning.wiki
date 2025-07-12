@@ -2,7 +2,7 @@
 # 🧠 The Birth of Machine Learning
 
 In 1943, Warren McCulloch and Walter Pitts introduced the **McCulloch-Pitts (MCP) neuron**, a binary logic gate that mimics brain cells [^1].  
-In 1957, **Frank Rosenblatt** built on this to propose the **perceptron** — a simple algorithm that could learn to classify inputs by adjusting weights [^2]. This laid the foundation for modern neural networks.
+In 1957, **Frank Rosenblatt** built on this to propose the **perceptron** — `a simple algorithm that could learn to classify inputs by adjusting weights` [^2].   --> This laid the foundation for modern neural networks.
 
 ---
 
@@ -43,18 +43,7 @@ Where:
 - If it's wrong → adjust weights to reduce future error.  
 - This gradually moves the decision boundary to correctly separate the classes.
 
----
-
-## 🧠 Summary Table
-
-| Component    | Description                                   |
-|--------------|-----------------------------------------------|
-| `x`          | Input features                                |
-| `w`          | Weights vector                                |
-| `b`          | Bias term                                     |
-| `ŷ`          | Prediction: `1 if w · x + b > 0`, else `0`     |
-| Update       | If wrong: adjust `w` and `b` using error       |
-| Converges    | If data is linearly separable                 |
+> 🟡 **Highlight:** It is important to note that the convergence of the perceptron is only guaranteed if the two classes are linearly separable, which mean that two classes can be perfectly separated by a linear decision boundary.
 
 ---
 
