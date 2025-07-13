@@ -14,7 +14,7 @@ This space serves as:
 
 ### 🔸 Foundations
 
-- [Perceptron & Adaline](./01_perceptron_adaline)
+- [Perceptron & Adaline](./【Chapter-0】From-Neurons-to-Learning:-Perceptron-&-Adaline-Explained)
 - [Logistic Regression](./Logistic-Regression)
 - [Decision Trees & Random Forests](./Decision-Trees)
 - [Naive Bayes](./Naive-Bayes)
