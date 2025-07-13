@@ -1,5 +1,4 @@
-# 【Chapter 0】From Neurons to Learning: Perceptron & Adaline Explained
-
+# Intro
 - In 1943, Warren McCulloch and Walter Pitts introduced the **McCulloch-Pitts (MCP) neuron**, a binary logic gate that mimics brain cells [^1].
 - In 1957, **Frank Rosenblatt** built on this to propose the **perceptron** — `a simple algorithm that could learn to classify inputs by adjusting weights` [^2].
 - In 1960, **Bernard Widrow and Tedd Hoff** introduced **Adaline (Adaptive Linear Neuron)** — `an improved model that used continuous-valued activation for learning`.
