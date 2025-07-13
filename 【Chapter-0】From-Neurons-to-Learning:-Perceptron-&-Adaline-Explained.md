@@ -1,4 +1,5 @@
 # Intro
+
 - In 1943, Warren McCulloch and Walter Pitts introduced the **McCulloch-Pitts (MCP) neuron**, a binary logic gate that mimics brain cells [^1].
 - In 1957, **Frank Rosenblatt** built on this to propose the **perceptron** — `a simple algorithm that could learn to classify inputs by adjusting weights` [^2].
 - In 1960, **Bernard Widrow and Tedd Hoff** introduced **Adaline (Adaptive Linear Neuron)** — `an improved model that used continuous-valued activation for learning`.
@@ -44,6 +45,8 @@ Where:
 >  Rosenblatt proved mathematically that the perceptron learning rule converges if the two classes can be separated by a linear hyperplane. **However, if the classes cannot be separated perfectly by such a linear decision boundary, the weights will never stop updating unless we set a maximum number of epochs.**
 
 # ⚙️ The Adaline Algorithm (Step-by-Step)
+
+> Since Adaline uses a continuous output (not just binary), it's possible to get gradients of the error function, which allows us to update weights based on the whole dataset.
 
 ## 1. Prediction
 
@@ -99,11 +102,12 @@ Where:
 
 ## 🔍 Comparison: Perceptron vs. Adaline
 
-| Aspect                 | Perceptron                    | Adaline                             |
-| ---------------------- | ----------------------------- | ----------------------------------- |
-| Activation function    | Unit step (binary)            | Identity (linear)                   |
-| Weight update based on | Binary prediction error       | Continuous activation error         |
-| Learning stability     | Less stable, discrete updates | More stable, gradient-based updates |
+| Feature                 | **Perceptron**                              | **Adaline**                                 |
+| ----------------------- | ------------------------------------------- | ------------------------------------------- |
+| **Error calculation**   | Instant update for misclassified data point | Error calculated over entire dataset        |
+| **Weight update**       | After each data point                       | After averaging errors over all data points |
+| **Activation function** | Step function (binary)                      | Linear function (continuous output)         |
+| **Update method**       | One-by-one (stochastic)                     | Batch (Gradient Descent)                    |
 
 # 📚 References
 
