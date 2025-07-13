@@ -39,7 +39,7 @@ Where:
 - `xⱼ` is the j-th input feature
 - `y` is the true label (0 or 1)
 
-## 3. Perceptron convergence
+## ✅ Summary:
 
 > 💡 **Note**  
 >  Rosenblatt proved mathematically that the perceptron learning rule converges if the two classes can be separated by a linear hyperplane. **However, if the classes cannot be separated perfectly by such a linear decision boundary, the weights will never stop updating unless we set a maximum number of epochs.**
@@ -93,14 +93,14 @@ Where:
 
 ---
 
-### ✅ Summary:
+## ✅ Summary:
 
 - Adaline **computes the prediction `z`**, compares it to the true label `y`, and **updates the weights based on how far off `z` is**.
 - The use of MSE gives us a **smooth loss surface**, allowing us to apply **gradient descent**.
 
 > 💡 **Note:** This is what makes Adaline more powerful than the perceptron — it has a meaningful loss function and smoother learning dynamics.
 
-## 🔍 Comparison: Perceptron vs. Adaline
+# 🔍 Comparison: Perceptron vs. Adaline
 
 | Feature                 | **Perceptron**                              | **Adaline**                                 |
 | ----------------------- | ------------------------------------------- | ------------------------------------------- |
